@@ -62,7 +62,7 @@ primzahlen: 168 Elemente vom Typ Halfword
 4. Graphische Darstellung
 
 sieb:
-
+    
 Adresse       Inhalt
 sieb + 0      0     (0 ist keine Primzahl)
 sieb + 1      0     (1 ist keine Primzahl)
@@ -79,3 +79,22 @@ primzahlen + 2     3
 primzahlen + 4     5
 ...
 primzahlen + 334   997
+
+5. Assembler Code (Sieb)
+
+- Sieb wird im Datenbereich mit "sieb SPACE 1001" angelegt (1001 Bytes)
+- Zugriff mit STRB/LDRB auf Adresse sieb + i
+- Register: r4 = i, r10 = j, r5 = Adresse sieb, r6 = 1, r7 = 0, r9 = sieb[i]
+
+Schleifen und Labels:
+- for_01: Initialisierung, i von 0 bis 1000
+- for_02: äußere Schleife, i von 2 bis 31
+- if_01: prüft, ob sieb[i] = 1 ist
+- for_03: innere Schleife, streicht Vielfache von i
+- Aufbau: for (Start) -> until (Test) -> do (Rumpf) -> step (erhöhen) -> enddo (Ende)
+
+Vergleich und Sprünge:
+- CMP vergleicht zwei Werte
+- BGT: raus aus der Schleife, wenn Laufvariable größer als Endwert
+- BNE: if überspringen, wenn sieb[i] nicht 1 ist
+- B: zurück zum Test der Schleife

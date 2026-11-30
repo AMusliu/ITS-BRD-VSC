@@ -1,0 +1,10 @@
+# Target labels
+ PrimzahlSiebASM.Debug+ITSboard_Assembly
+# Source files and their labels
+/Users/arlindmusliu/Documents/TI_Labor/gitProjekte/ITS-BRD-VSC/Programs/PrimzahlSiebASM/tmp/ITSboard_Assembly/default/CMakeFiles/PrimzahlSiebASM.Debug+ITSboard_Assembly-configure
+/Users/arlindmusliu/Documents/TI_Labor/gitProjekte/ITS-BRD-VSC/Programs/PrimzahlSiebASM/tmp/ITSboard_Assembly/default/CMakeFiles/PrimzahlSiebASM.Debug+ITSboard_Assembly-configure.rule
+/Users/arlindmusliu/Documents/TI_Labor/gitProjekte/ITS-BRD-VSC/Programs/PrimzahlSiebASM/tmp/ITSboard_Assembly/default/PrimzahlSiebASM.Debug+ITSboard_Assembly/src/PrimzahlSiebASM.Debug+ITSboard_Assembly-stamp/PrimzahlSiebASM.Debug+ITSboard_Assembly-configure.rule
+/Users/arlindmusliu/Documents/TI_Labor/gitProjekte/ITS-BRD-VSC/Programs/PrimzahlSiebASM/tmp/ITSboard_Assembly/default/PrimzahlSiebASM.Debug+ITSboard_Assembly/src/PrimzahlSiebASM.Debug+ITSboard_Assembly-stamp/PrimzahlSiebASM.Debug+ITSboard_Assembly-patch.rule
+/Users/arlindmusliu/Documents/TI_Labor/gitProjekte/ITS-BRD-VSC/Programs/PrimzahlSiebASM/tmp/ITSboard_Assembly/default/PrimzahlSiebASM.Debug+ITSboard_Assembly/src/PrimzahlSiebASM.Debug+ITSboard_Assembly-stamp/PrimzahlSiebASM.Debug+ITSboard_Assembly-update.rule
+/Users/arlindmusliu/Documents/TI_Labor/gitProjekte/ITS-BRD-VSC/Programs/PrimzahlSiebASM/tmp/ITSboard_Assembly/default/PrimzahlSiebASM.Debug+ITSboard_Assembly/src/PrimzahlSiebASM.Debug+ITSboard_Assembly-stamp/PrimzahlSiebASM.Debug+ITSboard_Assembly-download.rule
+/Users/arlindmusliu/Documents/TI_Labor/gitProjekte/ITS-BRD-VSC/Programs/PrimzahlSiebASM/tmp/ITSboard_Assembly/default/PrimzahlSiebASM.Debug+ITSboard_Assembly/src/PrimzahlSiebASM.Debug+ITSboard_Assembly-stamp/PrimzahlSiebASM.Debug+ITSboard_Assembly-mkdir.rule

@@ -1,0 +1,8 @@
+/Users/arlindmusliu/Documents/TI_Labor/gitProjekte/ITS-BRD-VSC/Programs/PrimzahlSiebASM/tmp/ITSboard_Assembly/default/CMakeFiles/database.dir
+/Users/arlindmusliu/Documents/TI_Labor/gitProjekte/ITS-BRD-VSC/Programs/PrimzahlSiebASM/tmp/ITSboard_Assembly/default/CMakeFiles/PrimzahlSiebASM.Debug+ITSboard_Assembly.dir
+/Users/arlindmusliu/Documents/TI_Labor/gitProjekte/ITS-BRD-VSC/Programs/PrimzahlSiebASM/tmp/ITSboard_Assembly/default/CMakeFiles/PrimzahlSiebASM.Debug+ITSboard_Assembly-build.dir
+/Users/arlindmusliu/Documents/TI_Labor/gitProjekte/ITS-BRD-VSC/Programs/PrimzahlSiebASM/tmp/ITSboard_Assembly/default/CMakeFiles/PrimzahlSiebASM.Debug+ITSboard_Assembly-configure.dir
+/Users/arlindmusliu/Documents/TI_Labor/gitProjekte/ITS-BRD-VSC/Programs/PrimzahlSiebASM/tmp/ITSboard_Assembly/default/CMakeFiles/PrimzahlSiebASM.Debug+ITSboard_Assembly-executes.dir
+/Users/arlindmusliu/Documents/TI_Labor/gitProjekte/ITS-BRD-VSC/Programs/PrimzahlSiebASM/tmp/ITSboard_Assembly/default/CMakeFiles/PrimzahlSiebASM.Debug+ITSboard_Assembly-database.dir
+/Users/arlindmusliu/Documents/TI_Labor/gitProjekte/ITS-BRD-VSC/Programs/PrimzahlSiebASM/tmp/ITSboard_Assembly/default/CMakeFiles/edit_cache.dir
+/Users/arlindmusliu/Documents/TI_Labor/gitProjekte/ITS-BRD-VSC/Programs/PrimzahlSiebASM/tmp/ITSboard_Assembly/default/CMakeFiles/rebuild_cache.dir

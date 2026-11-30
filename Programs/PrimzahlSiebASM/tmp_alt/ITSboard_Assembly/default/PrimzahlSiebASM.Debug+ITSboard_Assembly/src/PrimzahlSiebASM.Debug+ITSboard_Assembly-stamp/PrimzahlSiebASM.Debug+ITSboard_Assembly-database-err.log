@@ -1,0 +1,13 @@
+CMake Error at toolchain.cmake:5 (include):
+  include could not find requested file:
+
+    /Users/arlindmusliu/.vscode/extensions/arm.cmsis-csolution-1.72.0-darwin-arm64/tools/cmsis-toolbox/etc/AC6.6.16.2.cmake
+Call Stack (most recent call first):
+  CMakeLists.txt:26 (include)
+
+
+CMake Error at CMakeLists.txt:100 (cbuild_set_options_flags):
+  Unknown CMake command "cbuild_set_options_flags".
+
+
+ninja: error: rebuilding 'build.ninja': subcommand failed

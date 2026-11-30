@@ -24,6 +24,8 @@ DEFAULT_BRIGHTNESS DCW  800
 	
 text	DCB	"Hallo liebes TI-Labor (asm-project)",0
 
+sieb	SPACE	1001		; 1001 Bytes, Index = Zahl, 1 = Primzahl, 0 = gestrichen
+
 ;********************************************
 ; Code section, aligned on 8-byte boundery
 ;********************************************
@@ -47,26 +49,57 @@ main	PROC
         BL  lcdPrintS
 
 ; Primzahlen von 2 bis 1000 mit dem Sieb des Eratosthenes
-;
-; sieb: 1001 Bytes, Index = Zahl, 1 = Primzahl, 0 = gestrichen
-; primzahlen: 168 Halfwords
-; anzahl: Zaehler fuer gespeicherte Primzahlen
-;
-; Deklaration und Initialisierung:
-; - Alle Elemente im Sieb auf 1 setzen (Primzahl)
-; - [0] und [1] auf 0 setzen (Keine Primzahlen)
-;
-; Sieb:
-; - i laeuft von 2 bis 31 (i * i <= 1000)
-; - wenn sieb[i] = 1, dann ist i eine Primzahl
-; - Alle Vielfache von i ab i * i auf Null setzen, weiter in i Schritten
-;
-; Abspeichern:
-; - i laeuft von 2 bis 1000
-; - wenn sieb[i] noch 1 ist, dann i in primzahlen[anzahl] speichern
-; - anzahl wird um 1 erhoeht
-;
-; Java Code wie gewuenscht im README.md
+; Register: r4 = i, r10 = j, r5 = Adresse sieb, r6 = 1, r7 = 0, r9 = sieb[i]
+
+; Initialisierung: alle Elemente auf 1, danach sieb[0] und sieb[1] auf 0
+		LDR   r5, =sieb       ; Startadresse des Siebs
+		MOV   r6, #1          ; Wert 1 (Primzahl)
+
+for_01
+		MOV   r4, #0          ; i = 0
+until_01
+		CMP   r4, #1000
+		BGT   enddo_01        ; raus, wenn i > 1000
+do_01
+		STRB  r6, [r5, r4]    ; sieb[i] = 1
+step_01
+		ADD   r4, r4, #1      ; i++
+		B     until_01
+enddo_01
+
+		MOV   r7, #0          ; Wert 0 (keine Primzahl)
+		STRB  r7, [r5, #0]    ; sieb[0] = 0
+		STRB  r7, [r5, #1]    ; sieb[1] = 0
+
+; Sieb: i laeuft von 2 bis 31 (31 * 31 = 961 <= 1000)
+; ist sieb[i] = 1, werden die Vielfachen von i gestrichen (Start bei 2i)
+for_02
+		MOV   r4, #2          ; i = 2
+until_02
+		CMP   r4, #31
+		BGT   enddo_02        ; raus, wenn i > 31
+do_02
+if_01
+		LDRB  r9, [r5, r4]    ; r9 = sieb[i]
+		CMP   r9, #1
+		BNE   endif_01        ; i gestrichen: ueberspringen
+then_01
+for_03
+		ADD   r10, r4, r4     ; j = 2i
+until_03
+		CMP   r10, #1000
+		BGT   enddo_03        ; raus, wenn j > 1000
+do_03
+		STRB  r7, [r5, r10]   ; sieb[j] = 0
+step_03
+		ADD   r10, r10, r4    ; j = j + i
+		B     until_03
+enddo_03
+endif_01
+step_02
+		ADD   r4, r4, #1      ; i++
+		B     until_02
+enddo_02
 
 forever	b	forever		; nowhere to retun if main ends		
 		ENDP
