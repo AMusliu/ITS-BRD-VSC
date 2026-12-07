@@ -98,3 +98,14 @@ Vergleich und Sprünge:
 - BGT: raus aus der Schleife, wenn Laufvariable größer als Endwert
 - BNE: if überspringen, wenn sieb[i] nicht 1 ist
 - B: zurück zum Test der Schleife
+
+6. Abspeichern (Aufgabe 6)
+- Feld primzahlen: "primzahlen SPACE 336" (168 Halfwords, 2 Bytes pro Primzahl)
+- "ALIGN 2" davor, da sieb 1001 Bytes (ungerade) belegt und Halfwords
+  auf einer geraden Adresse liegen sollen
+- r8 = anzahl, r11 = Zeigt auf den nächsten freien Platz in primzahlen
+
+Schleife und Labels:
+- for_04: i von 2 bis 1000
+- if_02: prüft, ob sieb[i] = 1 ist
+- then_02: i mit STRH an Adresse r11 speichern, r11 um 2 erhöhen, anzahl um 1 erhöhen
